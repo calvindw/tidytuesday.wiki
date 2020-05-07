@@ -6,6 +6,6 @@ UNWTO is public data from The World Tourism Organization. This data somehow is a
 * UNWTO_1995_2018_imputed.csv: This contains UNWTO's clean data that I imputed based on the maximum values based on the series. 
 * UNWTO_1995_2018_arrival.csv: This is the data of inbound tourism for every country listed in the UNWTO in thousands.
 * UNWTO_1995_2018_departures.csv: This is the data of outbound tourism for every country listed in the UNWTO in thousands.
-* UNWTO_1995_2018_expanditure_in_the_country.csv: This is the data of inbound tourist's spending in a certain country ($US million). 
-* UNWTO_1995_2018_expanditure_other_countries.csv: This is the data of outbound tourist's spending in a certain country ($US million).	
+* UNWTO_1995_2018_expanditure_in_the_country.csv: This is the data of inbound tourists' spending in a certain country ($US million). 
+* UNWTO_1995_2018_expanditure_other_countries.csv: This is the data of outbound tourists' spending in a certain country ($US million).	
 
